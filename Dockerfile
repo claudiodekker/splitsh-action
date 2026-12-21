@@ -1,4 +1,4 @@
-FROM debian:buster-slim
+FROM debian:trixie-slim
 
 LABEL repository="https://github.com/claudiodekker/splitsh-action"
 LABEL homepage="https://github.com/claudiodekker/splitsh-action"
